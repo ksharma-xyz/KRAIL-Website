@@ -1,9 +1,9 @@
 ---
-title: Barrenjoey Lighthouse walk at Palm Beach
+title: Barrenjoey Lighthouse walk at Palm Beach, Sydney
 slug: barrenjoey-lighthouse-bus-palm-beach
 series: things-to-do
 tone: bus
-accent: Manly Wharf
+accent: Sydney
 status: ready
 approved: 2026-12-01
 approvedBy: operator
