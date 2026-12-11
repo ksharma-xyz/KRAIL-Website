@@ -1,5 +1,5 @@
 ---
-title: Walk the harbour from Bradleys Head to Chowder Bay
+title: Walk Sydney's harbour from Bradleys Head to Chowder Bay
 slug: bradleys-head-chowder-bay-ferry-walk
 series: things-to-do
 tone: ferry
