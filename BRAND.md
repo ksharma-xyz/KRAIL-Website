@@ -130,7 +130,7 @@ labels per feature block:
 The brand promise is **"Free is Pro"** — competitors lock features
 behind paywalls; KRAIL's core experience doesn't.
 
-### Right now (until at least December 2026)
+### Right now (no end date set)
 
 - **App is free.** No subscription. No in-app purchases.
 - **No ads.** Zero advertising during the launch period.
@@ -138,7 +138,7 @@ behind paywalls; KRAIL's core experience doesn't.
 
 ### Asterisk language (the only future promises we make)
 
-- `*Free for every Sydney commuter until December 2026.`
+- `*Free for every Sydney commuter for now.`
 - `*No ads during launch period.`
 
 These are the **only** asterisk lines on the site. They live in **one
