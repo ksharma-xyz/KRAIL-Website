@@ -12,7 +12,7 @@ publishAt: 2026-12-21T07:00+11:00
 hero: /images/blog/milsons-point-harbour-bridge-walk.webp
 heroAlt: Friends walk along the Harbour Bridge footway beside the steel arch, with a ferry on the harbour and the Opera House across the water.
 heroCredit: Image generated with Google Gemini for KRAIL
-summary: "Hello from the Harbour Bridge, with the Opera House on one side and Luna Park below! Walkers and riders go up opposite sides here, so let me show you yours."
+summary: "Hello from the Harbour Bridge, with the Opera House on one side and Luna Park below! Walkers and riders go up opposite sides at Milsons Point station."
 updated: 2026-12-01
 tags:
   - Station guide
