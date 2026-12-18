@@ -12,7 +12,7 @@ publishAt: 2026-12-22T07:00+11:00
 hero: /images/blog/victoria-cross-metro-exits-north-sydney.webp
 heroAlt: People picnic on a sunny park lawn beside an oval, with tall glass office towers and jacaranda trees behind.
 heroCredit: Image generated with Google Gemini for KRAIL
-summary: Welcome to Victoria Cross! Head out the north end for the leafy park and the oval, or the south end for Greenwood Plaza.
+summary: Welcome to Victoria Cross station! Head out the north end for the leafy park and the oval, or the south end for Greenwood Plaza.
 updated: 2026-11-22
 sources:
   - url: https://transportnsw.info/stop?q=206044
