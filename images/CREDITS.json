@@ -552,5 +552,16 @@
     "creator": "KRAIL, generated with Google Gemini",
     "modified": "Phone sized variant of sydney-hobart-start-watsons-bay.webp, 800x446.",
     "note": "Same generated image, made by blog-ship on 2026-12-19 for the mobile hero srcset."
+  },
+  "/images/blog/milsons-point-harbour-bridge-walk.webp": {
+    "licence": "Own work",
+    "creator": "KRAIL, generated with Google Gemini",
+    "modified": "Generated with Gemini (Nano Banana 2 Lite) in Google AI Studio, 1376x768."
+  },
+  "/images/blog/milsons-point-harbour-bridge-walk-800.webp": {
+    "licence": "Own work",
+    "creator": "KRAIL, generated with Google Gemini",
+    "modified": "Phone sized variant of milsons-point-harbour-bridge-walk.webp, 800x446.",
+    "note": "Same generated image, made by blog-ship on 2026-12-19 for the mobile hero srcset."
   }
 }
